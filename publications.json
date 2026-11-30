@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-23T17:05:23.745295+00:00",
+  "last_updated": "2026-11-30T18:02:48.143336+00:00",
   "profile": {
-    "citations": 938,
+    "citations": 942,
     "h_index": 15,
     "i10_index": 15
   },
@@ -61,6 +61,15 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:L8Ckcad2t8MC"
     },
     {
+      "title": "Incorporating connectivity into conservation planning for the optimal representation of multiple species and ecosystem services",
+      "authors": "SH Williams, SA Scriven, DFRP Burslem, JK Hill, G Reynolds, AL Agama, ...",
+      "year": 2020,
+      "journal": "Conservation Biology 34 (4), 934-942, 2020",
+      "volume_info": "",
+      "citations": 61,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:roLk4NBRz8UC"
+    },
+    {
       "title": "Natural and anthropogenic drivers of Bornean elephant movement strategies",
       "authors": "<strong>LJ Evans</strong>, B Goossens, AB Davies, G Reynolds, GP Asner",
       "year": 2020,
@@ -68,15 +77,6 @@
       "volume_info": "",
       "citations": 61,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:Se3iqnhoufwC"
-    },
-    {
-      "title": "Incorporating connectivity into conservation planning for the optimal representation of multiple species and ecosystem services",
-      "authors": "SH Williams, SA Scriven, DFRP Burslem, JK Hill, G Reynolds, AL Agama, ...",
-      "year": 2020,
-      "journal": "Conservation Biology 34 (4), 934-942, 2020",
-      "volume_info": "",
-      "citations": 60,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:roLk4NBRz8UC"
     },
     {
       "title": "Mapped aboveground carbon stocks to advance forest conservation and recovery in Malaysian Borneo",
@@ -156,7 +156,7 @@
       "year": 2015,
       "journal": "Herpetological Conservation and Biology 10 (June), 90-98, 2015",
       "volume_info": "",
-      "citations": 50,
+      "citations": 52,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:u5HHmVD_uO8C"
     },
     {
@@ -165,7 +165,7 @@
       "year": 2014,
       "journal": "Biodiversity Data Journal, e1076, 2014",
       "volume_info": "",
-      "citations": 17,
+      "citations": 18,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:2osOgNQ5qMEC"
     }
   ]
