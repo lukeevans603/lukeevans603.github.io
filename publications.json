@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-07T18:09:02.347982+00:00",
+  "last_updated": "2026-12-15T00:10:51.272997+00:00",
   "profile": {
-    "citations": 945,
+    "citations": 955,
     "h_index": 15,
     "i10_index": 15
   },
@@ -12,7 +12,7 @@
       "year": 2025,
       "journal": "Trends in ecology & evolution 40 (7), 629-638, 2025",
       "volume_info": "",
-      "citations": 36,
+      "citations": 39,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:mVmsd5A6BfQC"
     },
     {
@@ -48,7 +48,7 @@
       "year": 2021,
       "journal": "Global Ecology and Conservation 28, e01684, 2021",
       "volume_info": "",
-      "citations": 170,
+      "citations": 174,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:hqOjcs7Dif8C"
     },
     {
@@ -61,6 +61,15 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:L8Ckcad2t8MC"
     },
     {
+      "title": "Natural and anthropogenic drivers of Bornean elephant movement strategies",
+      "authors": "<strong>LJ Evans</strong>, B Goossens, AB Davies, G Reynolds, GP Asner",
+      "year": 2020,
+      "journal": "Global Ecology and Conservation 22, e00906, 2020",
+      "volume_info": "",
+      "citations": 63,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:Se3iqnhoufwC"
+    },
+    {
       "title": "Incorporating connectivity into conservation planning for the optimal representation of multiple species and ecosystem services",
       "authors": "SH Williams, SA Scriven, DFRP Burslem, JK Hill, G Reynolds, AL Agama, ...",
       "year": 2020,
@@ -68,15 +77,6 @@
       "volume_info": "",
       "citations": 61,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:roLk4NBRz8UC"
-    },
-    {
-      "title": "Natural and anthropogenic drivers of Bornean elephant movement strategies",
-      "authors": "<strong>LJ Evans</strong>, B Goossens, AB Davies, G Reynolds, GP Asner",
-      "year": 2020,
-      "journal": "Global Ecology and Conservation 22, e00906, 2020",
-      "volume_info": "",
-      "citations": 61,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:Se3iqnhoufwC"
     },
     {
       "title": "Mapped aboveground carbon stocks to advance forest conservation and recovery in Malaysian Borneo",
@@ -120,7 +120,7 @@
       "year": 2017,
       "journal": "PLoS ONE 12 (10), e0184804, 2017",
       "volume_info": "",
-      "citations": 22,
+      "citations": 23,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:WF5omc3nYNoC"
     },
     {
@@ -167,6 +167,15 @@
       "volume_info": "",
       "citations": 18,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:2osOgNQ5qMEC"
+    },
+    {
+      "title": "Population ecology of the estuarine crocodile (Crocodylus porosus) in the lower Kinabatangan River, Sabah",
+      "authors": "<strong>LJ Evans</strong>",
+      "year": 2011,
+      "journal": "Cardiff University, 2011",
+      "volume_info": "",
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9jYlHVgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jYlHVgAAAAJ:hFOr9nPyWt4C"
     }
   ]
 }
